@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
 """First Wins, True Numeric Order.
 
 Writes one text: a Node.js 22 program (standard library only) that
